@@ -462,3 +462,5 @@ table.data tbody tr:hover { background: #f2f6fc; }
   .foot-grid { flex-direction: column; }
   .stat-num { font-size: 2rem; }
 }
+
+.profile-facts .fact span { overflow-wrap: anywhere; min-width: 0; }
