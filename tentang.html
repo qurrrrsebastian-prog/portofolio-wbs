@@ -3,183 +3,110 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tentang — Avatar Putra Sigit</title>
+  <title>Tentang | Avatar Putra Sigit</title>
   <meta name="description" content="Profil Avatar Putra Sigit, Business Systems Analyst dan mahasiswa Sistem Informasi." />
+  <meta property="og:title" content="Tentang | Avatar Putra Sigit" />
+  <meta property="og:description" content="Profil Avatar Putra Sigit, Business Systems Analyst dan mahasiswa Sistem Informasi." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://qurrrrsebastian-prog.github.io/portofolio-wbs/tentang.html" />
+  <meta property="og:image" content="https://qurrrrsebastian-prog.github.io/portofolio-wbs/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://qurrrrsebastian-prog.github.io/portofolio-wbs/tentang.html" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="fonts/darker-grotesque.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
+  <a class="skip" href="#isi">Lewati ke isi</a>
   <header class="site-header">
-    <nav class="nav">
-      <a class="brand" href="index.html">Avatar Putra Sigit<span class="dot">.</span></a>
-      <div class="nav-links">
-        <a href="index.html">Beranda</a>
-        <a href="tentang.html" class="active">Tentang</a>
-        <a href="studi-kasus-wbs.html">Studi Kasus</a>
-      </div>
+    <nav class="nav wrap" aria-label="Utama">
+      <a class="brand" href="index.html">Avatar<span> Putra Sigit</span></a>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html" aria-current="page">Tentang</a></li>
+        <li><a href="studi-kasus-wbs.html">Studi Kasus</a></li>
+      </ul>
     </nav>
   </header>
 
-  <div class="page-head">
-    <div class="container">
-      <div class="breadcrumb"><a href="index.html">Beranda</a> / Tentang</div>
-      <h1>Avatar Putra Sigit</h1>
-      <p>Business Systems Analyst &middot; Mahasiswa Sistem Informasi</p>
-    </div>
-  </div>
-
-  <main>
-    <!-- Profil -->
-    <section>
-      <div class="container">
-        <div class="section-label">Profil Singkat</div>
-        <h2>Tentang Saya</h2>
-        <p class="lead">
-          Mahasiswa S1 Sistem Informasi yang menangani ERP untuk PT WBS, distributor alat kesehatan di Jakarta,
-          dari menggali kebutuhan sampai dipakai tim setiap hari.
-          Saya bekerja sendiri dan mengarahkan Claude serta GPT sebagai rekan kerja.
-        </p>
-        <div class="card" style="margin-top: 16px;">
-          <div class="profile-facts">
-            <div class="fact"><b>Nama</b><span>Avatar Putra Sigit</span></div>
-            <div class="fact"><b>Institusi</b><span>Universitas Budi Luhur &mdash; S1 Sistem Informasi (Semester 3)</span></div>
-            <div class="fact"><b>Email</b><span><a href="mailto:putraavaar@gmail.com">putraavaar@gmail.com</a></span></div>
-            <div class="fact"><b>GitHub</b><span><a href="https://github.com/qurrrrsebastian-prog" target="_blank" rel="noopener">github.com/qurrrrsebastian-prog</a></span></div>
-            <div class="fact"><b>LinkedIn</b><span><a href="https://www.linkedin.com/in/avatarputrasigit/" target="_blank" rel="noopener">linkedin.com/in/avatarputrasigit</a></span></div>
-          </div>
+  <main id="isi">
+    <section class="hero">
+      <div class="wrap split">
+        <div>
+          <h1>Tentang <span class="hand">saya</span></h1>
+          <p class="lead" style="margin-top: 40px">Mahasiswa S1 Sistem Informasi yang menangani ERP untuk PT WBS, distributor alat kesehatan di Jakarta, dari menggali kebutuhan sampai dipakai tim setiap hari. Saya bekerja sendiri dan mengarahkan Claude serta GPT sebagai rekan kerja.</p>
         </div>
+        <dl class="facts">
+          <div><dt>Nama</dt><dd>Avatar Putra Sigit</dd></div>
+          <div><dt>Kampus</dt><dd>Universitas Budi Luhur, S1 Sistem Informasi (semester 3)</dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:putraavaar@gmail.com">putraavaar@gmail.com</a></dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/qurrrrsebastian-prog" target="_blank" rel="noopener">github.com/qurrrrsebastian-prog</a></dd></div>
+          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/avatarputrasigit/" target="_blank" rel="noopener">linkedin.com/in/avatarputrasigit</a></dd></div>
+          <div><dt>Studio</dt><dd><a href="https://ava-group.vercel.app" target="_blank" rel="noopener">ava-group.vercel.app</a></dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- Pengalaman -->
-    <section class="section-alt">
-      <div class="container">
-        <div class="section-label">Pengalaman</div>
-        <h2>Pengalaman Kerja</h2>
-        <div class="grid grid-2" style="margin-top: 20px;">
-          <div class="card">
-            <div class="cv-item"><div class="cv-role">Business Systems Analyst (Analis Direksi &amp; IT)</div>
-            <div class="cv-meta">PT Weleri Bersaudara Semesta (WBS) &middot; Paruh waktu &middot; Desember 2026&ndash;Sekarang</div>
-            <p class="mb-0 text-muted">Menyiapkan laporan dan dashboard untuk direksi, sambil tetap memimpin pengembangan ERP perusahaan.</p></div>
-            <div class="cv-item"><div class="cv-role">IT &amp; Digital Transformation</div>
-            <div class="cv-meta">PT Weleri Bersaudara Semesta (WBS) &middot; Paruh waktu &middot; Juli&ndash;Desember 2026</div>
-            <p class="mb-0 text-muted">Menangani ERP stok, penjualan, dan keuangan, mendampingi tim pindah dari spreadsheet, serta menyiapkan laporan untuk direksi dan materi promosi.</p></div>
-          </div>
-          <div class="card">
-            <div class="cv-item"><div class="cv-role">Head of Business &amp; Growth</div>
-            <div class="cv-meta">PT Ratu Karmel Rope Access Indonesia (RKARI) &middot; Paruh waktu &middot; April 2026&ndash;Sekarang</div>
-            <p class="mb-0 text-muted">Mengurus pengembangan bisnis, menyusun estimasi biaya dan harga penawaran untuk disetujui pemilik, membuat laporan kas dan anggaran proyek, serta mengelola Google Ads dan situs perusahaan.</p></div>
-          </div>
-        </div>
+    <section class="section">
+      <div class="wrap split-top">
+        <h2>Pengalaman dan pendidikan</h2>
+        <ul class="rows">
+          <li><div class="when"><p class="small">Desember 2026 sampai sekarang</p><div><h3>Business Systems Analyst (Analis Direksi &amp; IT)</h3><p class="small">PT Weleri Bersaudara Semesta (WBS), paruh waktu</p><p class="muted">Menyiapkan laporan dan dashboard untuk direksi, sambil tetap memimpin pengembangan ERP perusahaan.</p></div></div></li>
+          <li><div class="when"><p class="small">Juli sampai Desember 2026</p><div><h3>IT &amp; Digital Transformation</h3><p class="small">PT Weleri Bersaudara Semesta (WBS), paruh waktu</p><p class="muted">Menangani ERP stok, penjualan, dan keuangan, mendampingi tim pindah dari spreadsheet, serta menyiapkan laporan untuk direksi dan materi promosi.</p></div></div></li>
+          <li><div class="when"><p class="small">April 2026 sampai sekarang</p><div><h3>Head of Business &amp; Growth</h3><p class="small">PT Ratu Karmel Rope Access Indonesia (RKARI), paruh waktu</p><p class="muted">Mengurus pengembangan bisnis, menyusun estimasi biaya dan harga penawaran untuk disetujui pemilik, membuat laporan kas dan anggaran proyek, serta mengelola Google Ads dan situs perusahaan.</p></div></div></li>
+          <li><div class="when"><p class="small">2025 sampai sekarang</p><div><h3>S1 Sistem Informasi</h3><p class="small">Universitas Budi Luhur, semester 3</p><p class="muted">Proyek kuliah mencakup UI/UX, pemrograman web, dan machine learning dasar.</p></div></div></li>
+        </ul>
       </div>
     </section>
 
-    <!-- Skills -->
-    <section>
-      <div class="container">
-        <div class="section-label">Keahlian</div>
+    <section class="section">
+      <div class="wrap">
+        <p class="label">Keahlian</p>
         <h2>Yang saya kerjakan</h2>
-        <div class="grid grid-3" style="margin-top: 22px;">
-          <div class="card"><h3 class="mt-0">Bisnis</h3><div class="skill-tags"><span>Analisis kebutuhan</span><span>Analisis proses</span><span>Uji penerimaan pengguna</span><span>Alur stok &amp; penjualan</span><span>Dasar pembukuan</span><span>PPN</span></div></div>
-          <div class="card"><h3 class="mt-0">AI</h3><div class="skill-tags"><span>Claude Code</span><span>GPT &amp; Codex</span><span>Buku aturan proyek</span><span>Kerja banyak sesi</span><span>LangChain</span></div></div>
-          <div class="card"><h3 class="mt-0">Sistem</h3><div class="skill-tags"><span>Laravel</span><span>Filament</span><span>MySQL</span><span>Python</span><span>Streamlit</span><span>Next.js</span></div></div>
+        <div class="cols">
+          <div><h3>Bisnis</h3><ul><li>Analisis kebutuhan</li><li>Analisis proses</li><li>Uji penerimaan pengguna</li><li>Alur stok &amp; penjualan</li><li>Dasar pembukuan</li><li>PPN</li></ul></div>
+          <div><h3>AI</h3><ul><li>Claude Code</li><li>GPT &amp; Codex</li><li>Buku aturan proyek</li><li>Kerja banyak sesi</li><li>LangChain</li></ul></div>
+          <div><h3>Sistem</h3><ul><li>Laravel</li><li>Filament</li><li>MySQL</li><li>Python</li><li>Streamlit</li><li>Next.js</li></ul></div>
         </div>
       </div>
     </section>
 
-    <!-- Highlight Projects -->
-    <section class="section-alt">
-      <div class="container">
-        <div class="section-label">Sorotan Project</div>
-        <h2>Project Pilihan</h2>
-        <p class="lead">
-          Proyek belajar yang kodenya terbuka.
-        </p>
-
-        <div class="grid grid-2" style="margin-top: 20px;">
-          <div class="card proj">
-            <div class="proj-name">Enterprise RAG with RBAC</div>
-            <div class="tech">Python &middot; Groq &middot; Streamlit</div>
-            <p class="proj-desc">Tanya jawab dokumen yang jawabannya mengikuti peran pengguna.</p>
-            <div class="proj-links">
-              <a class="link-repo" href="https://github.com/qurrrrsebastian-prog/enterprise-rag-rbac" target="_blank" rel="noopener">Repo</a>
-            </div>
-          </div>
-          <div class="card proj">
-            <div class="proj-name">Text-to-SQL Agent</div>
-            <div class="tech">Python &middot; LangChain &middot; SQLite</div>
-            <p class="proj-desc">Pertanyaan bahasa sehari-hari diubah menjadi kueri SQL.</p>
-            <div class="proj-links">
-              <a class="link-repo" href="https://github.com/qurrrrsebastian-prog/text-to-sql-agent" target="_blank" rel="noopener">Repo</a>
-            </div>
-          </div>
-          <div class="card proj">
-            <div class="proj-name">Registrasi Seminar</div>
-            <div class="tech">Laravel 11 &middot; MySQL</div>
-            <p class="proj-desc">Proyek kuliah: pendaftaran, tiket QR, absensi, dan sertifikat.</p>
-            <div class="proj-links">
-              <a class="link-repo" href="https://github.com/qurrrrsebastian-prog/seminar-laravel" target="_blank" rel="noopener">Repo</a>
-            </div>
-          </div>
-          <div class="card proj">
-            <div class="proj-name">Multi-Agent Research</div>
-            <div class="tech">Python &middot; LangChain &middot; Groq</div>
-            <p class="proj-desc">Agen peneliti, penulis, dan editor yang bekerja berurutan.</p>
-            <div class="proj-links">
-              <a class="link-repo" href="https://github.com/qurrrrsebastian-prog/multi-agent-research" target="_blank" rel="noopener">Repo</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="btn-row" style="margin-top: 20px; justify-content: center;">
-          <a href="https://github.com/qurrrrsebastian-prog" target="_blank" rel="noopener" class="btn btn-ghost" style="color: var(--navy-700); border-color: var(--line);">Lihat Semua Project di GitHub &nearr;</a>
-        </div>
+    <section class="section">
+      <div class="wrap">
+        <p class="label">Proyek belajar, kodenya terbuka</p>
+        <h2>Project pilihan</h2>
+        <ul class="rows links mt">
+          <li><a href="https://github.com/qurrrrsebastian-prog/enterprise-rag-rbac" target="_blank" rel="noopener"><h3>Enterprise RAG with RBAC</h3><p class="muted">Tanya jawab dokumen yang jawabannya mengikuti peran pengguna. Python, Groq, Streamlit.</p><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a></li>
+          <li><a href="https://github.com/qurrrrsebastian-prog/text-to-sql-agent" target="_blank" rel="noopener"><h3>Text-to-SQL Agent</h3><p class="muted">Pertanyaan bahasa sehari-hari diubah menjadi kueri SQL. Python, LangChain, SQLite.</p><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a></li>
+          <li><a href="https://github.com/qurrrrsebastian-prog/seminar-laravel" target="_blank" rel="noopener"><h3>Registrasi Seminar</h3><p class="muted">Proyek kuliah: pendaftaran, tiket QR, absensi, dan sertifikat. Laravel 11, MySQL.</p><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a></li>
+          <li><a href="https://github.com/qurrrrsebastian-prog/multi-agent-research" target="_blank" rel="noopener"><h3>Multi-Agent Research</h3><p class="muted">Agen peneliti, penulis, dan editor yang bekerja berurutan. Python, LangChain, Groq.</p><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a></li>
+        </ul>
+        <div class="actions"><a href="https://github.com/qurrrrsebastian-prog" target="_blank" rel="noopener" class="btn">Lihat Semua Project di GitHub</a></div>
       </div>
     </section>
 
-    <!-- Pendidikan -->
-    <section>
-      <div class="container">
-        <div class="section-label">Pendidikan</div>
-        <h2>Pendidikan</h2>
-        <div class="card" style="margin-top: 20px;">
-          <div class="cv-item">
-            <div class="cv-role">S1 Sistem Informasi</div>
-            <div class="cv-meta">Universitas Budi Luhur &middot; 2025&ndash;Sekarang (Semester 3)</div>
-            <p class="mb-0 text-muted">Proyek kuliah mencakup UI/UX, pemrograman web, dan machine learning dasar.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Kontak -->
-    <section class="section-alt">
-      <div class="container">
-        <div class="section-label">Kontak</div>
-        <h2>Hubungi Saya</h2>
-        <div class="card" style="margin-top: 16px;">
-          <p class="mb-0">
-            Email: <a href="mailto:putraavaar@gmail.com">putraavaar@gmail.com</a> &nbsp;&middot;&nbsp;
-            LinkedIn: <a href="https://www.linkedin.com/in/avatarputrasigit/" target="_blank" rel="noopener">linkedin.com/in/avatarputrasigit</a>
-          </p>
+    <section class="section blue">
+      <div class="wrap">
+        <h2>Hubungi saya</h2>
+        <p class="lead">Lewat email atau LinkedIn.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:putraavaar@gmail.com">putraavaar@gmail.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/avatarputrasigit/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container foot-grid">
-      <div>
-        <strong style="color:#fff;">Avatar Putra Sigit</strong><br />
-        Business Systems Analyst &middot; Mahasiswa Sistem Informasi
-      </div>
-      <div>
-        <a href="index.html">Beranda</a> &nbsp;&middot;&nbsp;
-        <a href="tentang.html">Tentang</a> &nbsp;&middot;&nbsp;
-        <a href="studi-kasus-wbs.html">Studi Kasus</a>
-      </div>
+    <div class="wrap">
+      <p>Avatar Putra Sigit<br /><span class="small">Business Systems Analyst, mahasiswa Sistem Informasi</span></p>
+      <ul>
+        <li><a href="https://ava-group.vercel.app" target="_blank" rel="noopener">AVA.Group</a></li>
+        <li><a href="https://github.com/qurrrrsebastian-prog" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/avatarputrasigit/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:putraavaar@gmail.com">Email</a></li>
+      </ul>
     </div>
   </footer>
-
 </body>
 </html>

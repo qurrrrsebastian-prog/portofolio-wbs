@@ -3,93 +3,152 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Studi Kasus: Sistem Manajemen PT WBS — Avatar Putra Sigit</title>
+  <title>Studi Kasus: Sistem Manajemen PT WBS | Avatar Putra Sigit</title>
   <meta name="description" content="Bagaimana pencatatan kertas dan spreadsheet di distributor alat kesehatan diganti dengan satu sistem stok, penjualan, dan keuangan." />
+  <meta property="og:title" content="Studi Kasus: Sistem Manajemen PT WBS | Avatar Putra Sigit" />
+  <meta property="og:description" content="Bagaimana pencatatan kertas dan spreadsheet di distributor alat kesehatan diganti dengan satu sistem stok, penjualan, dan keuangan." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://qurrrrsebastian-prog.github.io/portofolio-wbs/studi-kasus-wbs.html" />
+  <meta property="og:image" content="https://qurrrrsebastian-prog.github.io/portofolio-wbs/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://qurrrrsebastian-prog.github.io/portofolio-wbs/studi-kasus-wbs.html" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="fonts/darker-grotesque.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
+  <a class="skip" href="#isi">Lewati ke isi</a>
   <header class="site-header">
-    <nav class="nav">
-      <a class="brand" href="index.html">Avatar Putra Sigit<span class="dot">.</span></a>
-      <div class="nav-links">
-        <a href="index.html">Beranda</a>
-        <a href="tentang.html">Tentang</a>
-        <a href="studi-kasus-wbs.html" class="active">Studi Kasus</a>
-      </div>
+    <nav class="nav wrap" aria-label="Utama">
+      <a class="brand" href="index.html">Avatar<span> Putra Sigit</span></a>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="studi-kasus-wbs.html" aria-current="page">Studi Kasus</a></li>
+      </ul>
     </nav>
   </header>
 
-  <div class="page-head">
-    <div class="container">
-      <div class="breadcrumb"><a href="index.html">Beranda</a> / Studi Kasus</div>
-      <h1>Sistem Manajemen PT WBS</h1>
-      <p>Dari kertas dan spreadsheet menjadi satu sistem kerja &middot; Juli&ndash;Desember 2026</p>
-    </div>
-  </div>
+  <main id="isi">
+    <section class="hero">
+      <div class="wrap split">
+        <div>
+          <p class="muted">Studi kasus, Juli sampai Desember 2026</p>
+          <h1 style="margin-top: 12px"><span class="pixel">Sistem</span> Manajemen PT WBS</h1>
+          <p class="lead">Dari kertas dan spreadsheet menjadi satu sistem kerja.</p>
+          <div class="actions">
+            <a href="https://github.com/qurrrrsebastian-prog/wbs-erp-case-study" target="_blank" rel="noopener" class="btn btn-primary">Baca Detail Teknis</a>
+          </div>
+        </div>
+        <figure>
+          <div class="flow">
+            <div class="note">
+              <p class="small">Catatan sales</p>
+              <p>Masker bedah, 40 kotak.<br />Cukup <u id="dari">ditulis sekali</u><br />untuk semua dokumen.</p>
+            </div>
+            <div class="sheet">
+              <p>Dari satu input</p>
+              <ul>
+                <li>Faktur <span class="pixel" id="ke">40 kotak</span></li>
+                <li>Surat jalan <span class="pixel">40 kotak</span></li>
+                <li>Kuitansi <span class="pixel">40 kotak</span></li>
+                <li>Jurnal <span class="pixel">Seimbang</span></li>
+              </ul>
+            </div>
+            <svg aria-hidden="true"><path fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </div>
+          <figcaption class="small">Contoh ilustrasi, bukan data perusahaan</figcaption>
+        </figure>
+      </div>
+    </section>
 
-  <main>
-    <section>
-      <div class="container">
-        <div class="section-label">Masalah</div>
-        <h2>Satu penjualan, dicatat berkali-kali</h2>
-        <p class="lead">Stok diperbarui dari ingatan. Faktur, surat jalan, dan kuitansi diketik terpisah, sehingga isinya bisa berbeda. Pembukuan baru disusun setelah transaksi lewat.</p>
+    <section class="section">
+      <div class="wrap split-top">
+        <div>
+          <p class="label">Masalah</p>
+          <h2>Satu penjualan, dicatat <span class="hand">berkali-kali</span></h2>
+        </div>
+        <p class="lead beside">Stok diperbarui dari ingatan. Faktur, surat jalan, dan kuitansi diketik terpisah, sehingga isinya bisa berbeda. Pembukuan baru disusun setelah transaksi lewat.</p>
       </div>
     </section>
-    <section class="section-alt">
-      <div class="container">
-        <div class="section-label">Solusi</div>
+
+    <section class="section">
+      <div class="wrap">
+        <p class="label">Solusi</p>
         <h2>Transaksi menjadi satu-satunya sumber data</h2>
-        <div class="grid grid-2" style="margin-top: 22px;"><div class="card"><h3 class="mt-0">Gudang</h3><p class="text-muted mb-0">Stok per batch dan tanggal kedaluwarsa, penerimaan barang, retur, dan stok opname.</p></div>
-<div class="card"><h3 class="mt-0">Sales</h3><p class="text-muted mb-0">Penawaran, faktur, surat jalan, dan kuitansi dari satu kali input.</p></div>
-<div class="card"><h3 class="mt-0">Finance</h3><p class="text-muted mb-0">Jurnal berpasangan otomatis, buku kas, piutang, hutang, dan laporan PPN.</p></div>
-<div class="card"><h3 class="mt-0">Manajemen</h3><p class="text-muted mb-0">Ringkasan untuk direksi, pemantauan target, dan dasbor analis.</p></div></div>
+        <ul class="rows pairs mt">
+          <li><h3>Gudang</h3><p class="muted">Stok per batch dan tanggal kedaluwarsa, penerimaan barang, retur, dan stok opname.</p></li>
+          <li><h3>Sales</h3><p class="muted">Penawaran, faktur, surat jalan, dan kuitansi dari satu kali input.</p></li>
+          <li><h3>Finance</h3><p class="muted">Jurnal berpasangan otomatis, buku kas, piutang, hutang, dan laporan PPN.</p></li>
+          <li><h3>Manajemen</h3><p class="muted">Ringkasan untuk direksi, pemantauan target, dan dasbor analis.</p></li>
+        </ul>
       </div>
     </section>
-    <section>
-      <div class="container">
-        <div class="section-label">Keputusan teknis</div>
-        <h2>Tiga aturan yang menjaga angka tetap benar</h2>
-        <div class="grid grid-3" style="margin-top: 22px;"><div class="card"><h3 class="mt-0">Jurnal harus seimbang</h3><p class="text-muted mb-0">Jurnal yang debet dan kreditnya berbeda ditolak sebelum tersimpan.</p></div>
-<div class="card"><h3 class="mt-0">Akses sampai tingkat kolom</h3><p class="text-muted mb-0">Harga modal hanya terlihat oleh peran yang berwenang, termasuk di berkas ekspor.</p></div>
-<div class="card"><h3 class="mt-0">Satu sumber angka</h3><p class="text-muted mb-0">Laporan yang menampilkan angka sama membacanya dari tempat yang sama.</p></div></div>
-      </div>
-    </section>
-    <section class="section-alt">
-      <div class="container">
-        <div class="section-label">Peran saya</div>
-        <h2>Saya menentukan aturannya, AI menulis sebagian besar kodenya</h2>
+
+    <section class="section blue">
+      <div class="wrap">
+        <h2>Saya menentukan <span class="hand">aturannya,</span> AI menulis sebagian besar <span class="pixel">kodenya</span></h2>
         <p class="lead">Saya menggali kebutuhan dari direksi dan staf, menetapkan aturan bisnis, menguji alur tiap peran, lalu mencocokkan hasilnya dengan catatan perusahaan. Claude Code menulis sebagian besar kode, dan GPT menjadi pembanding. Karena itulah satu orang bisa membawa ERP dari versi pertama sampai dipakai harian dalam hitungan minggu.</p>
       </div>
     </section>
-    <section>
-      <div class="container">
-        <div class="section-label">Kondisi sekarang</div>
-        <h2>Dipakai setiap hari dan terus dikembangkan</h2>
-        <div class="grid grid-3" style="margin-top: 22px;"><div class="card"><h3 class="mt-0">34 modul</h3><p class="text-muted mb-0">dan 49 halaman laporan serta alat bantu.</p></div>
-<div class="card"><h3 class="mt-0">860+ tes otomatis</h3><p class="text-muted mb-0">untuk perhitungan, transaksi, dan hak akses.</p></div>
-<div class="card"><h3 class="mt-0">Laravel 12</h3><p class="text-muted mb-0">dengan Filament 4, PHP 8.2, dan MySQL.</p></div></div>
-        <p class="text-muted" style="margin-top: 22px;">Halaman ini tidak memuat angka keuangan, pelanggan, atau pemasok. Kode sumber milik perusahaan dan bersifat privat.</p>
-        <div class="btn-row" style="margin-top: 20px;">
-          <a href="https://github.com/qurrrrsebastian-prog/wbs-erp-case-study" target="_blank" rel="noopener" class="btn btn-primary">Baca Detail Teknis &nearr;</a>
-        </div>
+
+    <section class="section" style="border: 0">
+      <div class="wrap">
+        <p class="label">Keputusan teknis</p>
+        <h2>Tiga aturan yang menjaga angka tetap benar</h2>
+        <ol class="steps">
+          <li><span class="pixel">1</span><h3>Jurnal harus seimbang</h3><p>Jurnal yang debet dan kreditnya berbeda ditolak sebelum tersimpan.</p></li>
+          <li><span class="pixel">2</span><h3>Akses sampai tingkat kolom</h3><p>Harga modal hanya terlihat oleh peran yang berwenang, termasuk di berkas ekspor.</p></li>
+          <li><span class="pixel">3</span><h3>Satu sumber angka</h3><p>Laporan yang menampilkan angka sama membacanya dari tempat yang sama.</p></li>
+        </ol>
       </div>
     </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <div>
+          <p class="label">Kondisi sekarang</p>
+          <h2>Dipakai setiap hari dan terus dikembangkan</h2>
+          <p class="lead">Dibangun dengan Laravel 12, Filament 4, PHP 8.2, dan MySQL.</p>
+          <p class="small" style="margin-top: 16px; max-width: 560px">Halaman ini tidak memuat angka keuangan, pelanggan, atau pemasok. Kode sumber milik perusahaan dan bersifat privat.</p>
+          <div class="actions"><a href="https://github.com/qurrrrsebastian-prog/wbs-erp-case-study" target="_blank" rel="noopener" class="btn btn-primary">Baca Detail Teknis</a></div>
+        </div>
+        <dl class="panel">
+          <div><dt>modul, dari stok per batch sampai jurnal otomatis</dt><dd>34</dd></div>
+          <div><dt>halaman laporan dan alat bantu kerja</dt><dd>49</dd></div>
+          <div><dt>tes otomatis yang menjaga perhitungan dan hak akses</dt><dd>860+</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <script>
+      // Garis pena dari catatan ke dokumen, diukur ulang saat ukuran berubah.
+      (function () {
+        var box = document.querySelector('.flow'), path = box.querySelector('path')
+        var from = document.getElementById('dari'), to = document.getElementById('ke')
+        function draw() {
+          var b = box.getBoundingClientRect(), f = from.getBoundingClientRect(), t = to.getBoundingClientRect()
+          var sx = f.right - b.left + 6, sy = f.top - b.top + f.height / 2
+          var ex = t.right - b.left + 6, ey = t.top - b.top + t.height / 2
+          path.setAttribute('d', 'M' + sx + ' ' + sy + ' C' + (ex + 64) + ' ' + (sy - 4) + ' ' + (ex + 64) + ' ' + (ey - 4) + ' ' + ex + ' ' + ey + ' m9 -7 L' + ex + ' ' + ey + ' l10 5')
+        }
+        draw()
+        document.fonts.ready.then(draw)
+        new ResizeObserver(draw).observe(box)
+      })()
+    </script>
   </main>
 
   <footer class="site-footer">
-    <div class="container foot-grid">
-      <div>
-        <strong style="color:#fff;">Avatar Putra Sigit</strong><br />
-        Business Systems Analyst
-      </div>
-      <div>
-        <a href="index.html">Beranda</a> &nbsp;&middot;&nbsp;
-        <a href="tentang.html">Tentang</a> &nbsp;&middot;&nbsp;
-        <a href="studi-kasus-wbs.html">Studi Kasus</a>
-      </div>
+    <div class="wrap">
+      <p>Avatar Putra Sigit<br /><span class="small">Business Systems Analyst, mahasiswa Sistem Informasi</span></p>
+      <ul>
+        <li><a href="https://ava-group.vercel.app" target="_blank" rel="noopener">AVA.Group</a></li>
+        <li><a href="https://github.com/qurrrrsebastian-prog" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/avatarputrasigit/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:putraavaar@gmail.com">Email</a></li>
+      </ul>
     </div>
   </footer>
-
 </body>
 </html>
