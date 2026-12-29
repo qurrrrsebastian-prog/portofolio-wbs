@@ -37,7 +37,7 @@ a { color: var(--blue); text-underline-offset: 4px; }
 .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
 .brand { color: var(--text); font-weight: 600; text-decoration: none; }
 .nav ul { display: flex; gap: 32px; }
-.nav li a { display: block; padding: 8px 0; color: var(--subtle); font-size: 16px; text-decoration: none; transition: color .15s; }
+.nav li a { white-space: nowrap; display: block; padding: 8px 0; color: var(--subtle); font-size: 16px; text-decoration: none; transition: color .15s; }
 .nav li a:hover, .nav li a[aria-current] { color: var(--text); }
 .nav li a[aria-current] { box-shadow: 0 2px var(--blue); }
 
@@ -150,3 +150,4 @@ figcaption { margin: 16px 0 0 48px; }
   .sheet, figcaption { margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+@media (max-width: 380px) { .nav ul { gap: 14px; } .nav li a { font-size: 15px; } }
